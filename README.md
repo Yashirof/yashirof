@@ -10,7 +10,7 @@
  - Sou desenvolvedor backend , utilizo python e JavaScript para meus projetos tenho experiencia com Bootstrap , arduino e Tailwind CSS.
  - Desenvolvo Bots e scripts de diversos tipos
  - tenho uma loja chamada [VoidStore](https://www.voidsmurfs.com/) na qual vendo meus produtos
- - Desenvolvo bots e e scripts no meu [servidor](https://discord.gg/voidstore)
+ - Desenvolvo bots e e scripts no meu [servidor](https://discord.gg/astrofisicas)
 <div align='center'>
 <hr style="border: 1px solid black;">
 
