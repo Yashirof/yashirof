@@ -6,7 +6,7 @@
   <img src="https://media.tenor.com/gkyKEmCcyOYAAAAd/purple-anime.gif" alt="Hello world" align="center" width="200" height="200">
 </div>
 
-<strong><p>Me chamo Danyllo <strong></strong> tenho 20 anos. Tenho contato com programação desde meus 15 anos e me interesso pela area de Automação, Machine learning E Ai.
+<strong><p>Me chamo Danyllo <strong></strong> tenho 22 anos. Tenho contato com programação desde meus 15 anos e me interesso pela area de Automação, Machine learning E Ai.
  - Sou desenvolvedor backend , utilizo python e JavaScript para meus projetos tenho experiencia com Bootstrap , arduino e Tailwind CSS.
  - Desenvolvo Bots e scripts de diversos tipos
  - tenho uma loja chamada [VoidStore](https://www.voidsmurfs.com/) na qual vendo meus produtos
