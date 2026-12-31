@@ -4,7 +4,7 @@
 
 **Crio sites, aplicações web e automações, usando IA no desenvolvimento.**
 
-Programo desde os 15 anos. Comecei com bots e scripts em Python e JavaScript, e hoje faço projetos completos: interface, servidor, banco de dados e publicação. Uso o Claude para planejar, programar e testar.
+Programo desde os 15 anos. Comecei com bots e scripts em Python e JavaScript, e hoje faço projetos completos: interface, servidor, banco de dados e publicação.
 
 ### O que eu faço
 
@@ -43,7 +43,6 @@ O código destes projetos é privado.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-000000?style=flat-square&logo=claude&logoColor=white)
 
 ## Contato
 
