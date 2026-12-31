@@ -1,0 +1,51 @@
+name: Foto do espaço do dia
+
+on:
+  schedule:
+    - cron: "17 13 * * *"
+    - cron: "43 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: foto-do-espaco
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Buscar a foto e salvar no diário
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DONO: ${{ github.repository_owner }}
+          DONO_ID: ${{ github.repository_owner_id }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 5 --retry-delay 20 --retry-all-errors \
+            "https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=1" -o /tmp/foto.json
+          DIA=$(jq -er '.[0].date | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$"))' /tmp/foto.json)
+          gh auth setup-git
+          git clone -q --depth 1 --branch "$BRANCH" "https://github.com/$REPO.git" /tmp/repo
+          cd /tmp/repo
+          ARQ=foto-do-espaco.md
+          if [ ! -f "$ARQ" ]; then
+            printf '%s\n' '# Foto do espaço do dia' '' \
+              'Diário atualizado por uma automação com a foto astronômica do dia da NASA (APOD).' '' \
+              '| Dia | Título | Crédito |' '|---|---|---|' > "$ARQ"
+          fi
+          if grep -qF "| [$DIA](" "$ARQ"; then echo "A foto de $DIA já está salva."; exit 0; fi
+          jq -r '
+            def limpo: gsub("<[^>]*>"; "") | gsub("&amp;"; "&") | gsub("&#0?39;|&#8217;"; "\u0027")
+              | gsub("[|<>`]|\\[|\\]"; "") | gsub("\\s+"; " ") | gsub("^ | $"; "");
+            .[0] | select(.permalink | test("^https://science\\.nasa\\.gov/[A-Za-z0-9/_-]+$"))
+            | "| [\(.date)](\(.permalink)) | \(.title | limpo) | \((.credit // "") | limpo | if . == "" then "NASA" else . end) |"
+          ' /tmp/foto.json >> "$ARQ"
+          git config user.name "$DONO"
+          git config user.email "$DONO_ID+$DONO@users.noreply.github.com"
+          git add "$ARQ"
+          if git diff --cached --quiet; then echo "Dados inesperados da NASA."; exit 1; fi
+          git commit -qm "Foto do espaço de $DIA (automático)"
+          git push -q origin "HEAD:$BRANCH"
