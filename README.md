@@ -1,24 +1,54 @@
-<div align="center"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9003FF&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9003FF&height=120&section=header" alt="" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=roboto+italic&duration=4000&pause=1000&color=AE22F7&center=true&vCenter=true&width=435&lines=Hi+%2C+welcome+to+my+github+)](https://git.io/typing-svg)
+# Oi, eu sou o Danyllo
 
-<div align="center">
-  <img src="https://media.tenor.com/gkyKEmCcyOYAAAAd/purple-anime.gif" alt="Hello world" align="center" width="200" height="200">
-</div>
+**Crio sites, aplicações web e automações, usando IA no desenvolvimento.**
 
-<strong><p>Me chamo Danyllo <strong></strong> tenho 22 anos. Tenho contato com programação desde meus 15 anos e me interesso pela area de Automação, Machine learning E Ai.
- - Sou desenvolvedor backend , utilizo python e JavaScript para meus projetos tenho experiencia com Bootstrap , arduino e Tailwind CSS.
- - Desenvolvo Bots e scripts de diversos tipos
- - tenho uma loja chamada [VoidStore](https://www.voidsmurfs.com/) na qual vendo meus produtos
- - Desenvolvo bots e e scripts no meu [servidor](https://discord.gg/astrofisicas)
-<div align='center'>
-<hr style="border: 1px solid black;">
+Programo desde os 15 anos. Comecei com bots e scripts em Python e JavaScript, e hoje faço projetos completos: interface, servidor, banco de dados e publicação. Uso o Claude para planejar, programar e testar.
 
+<img align="right" width="260" src="https://media.tenor.com/gkyKEmCcyOYAAAAd/purple-anime.gif" alt="GIF de anime em tons de roxo" />
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yashirof&show_icons=true&theme=midnight-purple)
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=yashirof&bg_color=050505&color=8000ff&line=780ae6&point=1dcd3b&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### O que eu faço
 
-<div align="center"> 
+- **Sites para negócios**, com foco em celular e contato pelo WhatsApp
+- **Aplicações web** com painel, banco de dados e pagamento
+- **Automações e bots** que tiram trabalho repetitivo do caminho
+- **Experiências 3D e animadas** no navegador
 
+## Projetos recentes
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9003FF&height=120&section=footer"/>
+O código destes projetos é privado.
+
+| Projeto | O que é | Feito com |
+|---|---|---|
+| **VOID STUDIO** | Loja de camisetas com painel administrativo, envio de arte pelo cliente e integração com o Mercado Pago (Pix e cartão) | React, TypeScript, FastAPI |
+| **LeadHunter** | App que encontra empresas sem site ou com site ruim e organiza o contato em um CRM | Next.js, PostgreSQL, Prisma |
+| **Vitrine de sites** | 27 modelos de site para negócios locais, de barbearia a energia solar | HTML, CSS, JavaScript |
+| **ARTENSE** | Site para uma marca de design e modelagem 3D de joias | React, Three.js, GSAP, FastAPI |
+| **Arena de Duelos** | Jogo no Roblox em que comentários e presentes de uma live do TikTok viram duelos | Luau, Node.js |
+
+## Código aberto
+
+- [apod-nasa-discord-bot](https://github.com/Yashirof/apod-nasa-discord-bot): bot de Discord que mostra uma imagem do universo por dia, com explicação
+- [ayanami-bot-discord](https://github.com/Yashirof/ayanami-bot-discord): bot de Discord que envia imagens quando é mencionado
+- [lastfm-bot](https://github.com/Yashirof/lastfm-bot): bot em JavaScript
+- [bot-de-pagamentos-automaticos](https://github.com/Yashirof/bot-de-pagamentos-automaticos): bot de pagamentos em JavaScript
+
+## Ferramentas
+
+![Python](https://img.shields.io/badge/Python-9003FF?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-9003FF?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-9003FF?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-9003FF?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-9003FF?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-9003FF?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-9003FF?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-9003FF?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-9003FF?style=flat-square&logo=threedotjs&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-9003FF?style=flat-square&logo=claude&logoColor=white)
+
+## Contato
+
+[Discord](https://discord.gg/astrofisicas) · [Instagram](https://instagram.com/emotivetime) · [X](https://x.com/curandodores)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9003FF&height=120&section=footer" alt="" />
